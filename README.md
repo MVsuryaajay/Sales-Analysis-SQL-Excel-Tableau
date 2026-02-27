@@ -1,0 +1,2 @@
+# Sales-Analysis-SQL-Excel-Tableau
+This project provides a comprehensive analysis of [Region/Company] sales data to identify growth drivers and seasonal trends. I utilized SQL for complex data extraction and joins, Excel for preliminary data auditing and pivot-table exploration, and Tableau to build a high-impact executive dashboard. Key deliverables include a breakdown of product-level profitability and a 12-month sales forecast.
